@@ -1,6 +1,6 @@
 # dustySG
 
-
+*** Currently in the process of having the full package published ***
 
 <p align="center">
   <img src="DustySG Orbital Tech Logo.png" width="150">
