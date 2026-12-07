@@ -1,5 +1,11 @@
 # dustySG
 
+
+
+<p align="center">
+  <img src="dustySG_logo.png" width="200">
+</p>
+
 Markov chain Monte Carlo built for basic dust typing and mass estimation from near-infrared photometry (originally for JWST and HST, but also includes the files needed for use with Spitzer data) of massive stars; works especially well for low effective-temperature supergiants. Estimates account for varying amounts of silicates and carbon, plus a blackbody to model the stellar body and fit the photometry. 
 
 This code was inspired by Sebastian Gomez's work with dustysn, though it was built for quick typing of SGs and includes a baseline fit for the stellar body, plus additional adjustments to account for an onion-like dust composition reflective of internal stellar dynamics and its variable mass-loss history. 
