@@ -26,7 +26,7 @@ pip install dustySG
 
 Or install from source:
 ```bash
-git clone https://github.com/healys642/MCMC_Massive_Star_Dust.git
+git clone https://github.com/healys642/dustySG.git
 cd dustysn
 pip install -e .
 ```
