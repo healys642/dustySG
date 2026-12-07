@@ -1,7 +1,10 @@
-# MCMC_Massive_Star_Dust
+# dustySG
 
 Markov chain Monte Carlo built for basic dust typing and mass estimation from near-infrared photometry (originally for JWST and HST, but also includes the files needed for use with Spitzer data) of massive stars; works especially well for low effective-temperature supergiants. Estimates account for varying amounts of silicates and carbon, plus a blackbody to model the stellar body and fit the photometry. 
 
+Code for this work was inspired by that done by Sebastian Gomez with dustysn, though built for quick typing of SGs and includes a baseline fit for the stellar body and then additional adjustments to account for an onion-like dust composition reflective of the internal stellar dynamics and its variable mass loss history 
+
+While similar code exists, it generally works best with spectra and, as a result, requires more computational resources. This code is built for speed and to take advantage of the current and future landscape of space-based IR data, e.g., Roman and Rubin. 
 
 ## Quick Start
 
