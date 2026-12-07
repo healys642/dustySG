@@ -3,7 +3,7 @@
 
 
 <p align="center">
-  <img src="DustySG_logo.png" width="250">
+  <img src="DustySG_Logo.png" width="250">
 </p>
 
 Markov chain Monte Carlo built for basic dust typing and mass estimation from near-infrared photometry (originally for JWST and HST, but also includes the files needed for use with Spitzer data) of massive stars; works especially well for low effective-temperature supergiants. Estimates account for varying amounts of silicates and carbon, plus a blackbody to model the stellar body and fit the photometry. 
