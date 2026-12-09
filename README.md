@@ -1,9 +1,9 @@
 # dustySG
 
-*** Currently in the process publishing the full package ***
+*** Currently in the process of publishing the full package ***
 
 <p align="center">
-  <img src="DustySG Orbital Tech Logo.png" width="150">
+  <img src="images/DustySG Orbital Tech Logo.png" width="150">
 </p>
 
 Markov chain Monte Carlo built for basic dust typing and mass estimation from near-infrared photometry (originally for JWST and HST, but also includes the files needed for use with Spitzer data) of massive stars; works especially well for low effective-temperature supergiants. Estimates account for varying amounts of silicates and carbon, plus a blackbody to model the stellar body and fit the photometry. 
